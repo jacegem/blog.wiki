@@ -10,6 +10,7 @@ CPU 주파수	 | 듀얼 코어 1.6 burst up to 2.16 GHz | 	듀얼 코어 1.5 GHz
 시스템 메모리	 | 1 GB DDR3 | 	1 GB DDR3	 | 512 MB DDR3 | 	512 MB DDR3 | 	256 MB DDR3
 
 ### DS216j 2베이
+- [지마켓](http://item2.gmarket.co.kr/Item/detailview/Item.aspx?goodscode=784447054&GoodsSale=Y&jaehuid=200001169&NaPm=ct%3Dip6n6j2g%7Cci%3Da5ea7185e67f2bf424a025e9a1e8601061273414%7Ctr%3Dslsl%7Csn%3D24%7Chk%3D0d7a6180c040dcb010c9987baa7980d5033a71f9) - 201910원
 - [11번가](http://www.11st.co.kr/product/SellerProductDetail.tmall?method=getSellerProductDetail&prdNo=1174830650&NaPm=ct=ip66sg0g|ci=0db227514190e4d8f298dd427f8046b48fec8020|tr=slsl|sn=17703|hk=ce2fcef8ab0bc47cfadf3ce28178805e5f298ccb&utm_term=&utm_campaign=-&utm_source=%B3%D7%C0%CC%B9%F6_PCS&utm_medium=%B0%A1%B0%DD%BA%F1%B1%B3) - 218000원
 
 ### DS415play 4베이
