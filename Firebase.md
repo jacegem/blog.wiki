@@ -1,7 +1,7 @@
 
 ### Understand Firebase Realtime Database Rules [more](https://firebase.google.com/docs/database/security/#section-overview)
 
-Rule Types|
+Rule Types| Desc
 ---|---
 .read |	Describes if and when data is allowed to be read by users.
 .write | Describes if and when data is allowed to be written.
