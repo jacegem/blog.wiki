@@ -7,6 +7,7 @@
 CPU 모델|	`Intel Celeron N3050` | 	STM STiH412	 | Marvell Armada 385 88F6820 | 	Marvell Armada 385 88F6820	| Marvell Armada 370 88F6707
 CPU 아키텍처 | 	`64-bit` | 32-bit	 | 32-bit	 | 32-bit	 | 32-bit
 CPU 주파수	 | 듀얼 코어 1.6 burst up to 2.16 GHz | 	듀얼 코어 1.5 GHz	 | 듀얼 코어 1.3 GHz	 | 듀얼 코어 1.0 GHz	 | 800 MHz
+시스템 메모리	 | 1 GB DDR3 | 	1 GB DDR3	 | 512 MB DDR3 | 	512 MB DDR3 | 	256 MB DDR3
 
 ### DS216j 2베이
 - [11번가](http://www.11st.co.kr/product/SellerProductDetail.tmall?method=getSellerProductDetail&prdNo=1174830650&NaPm=ct=ip66sg0g|ci=0db227514190e4d8f298dd427f8046b48fec8020|tr=slsl|sn=17703|hk=ce2fcef8ab0bc47cfadf3ce28178805e5f298ccb&utm_term=&utm_campaign=-&utm_source=%B3%D7%C0%CC%B9%F6_PCS&utm_medium=%B0%A1%B0%DD%BA%F1%B1%B3) - 218000원
