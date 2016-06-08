@@ -6,7 +6,7 @@
 
 CORONA SDK| CORONA Enterprise Small business | CORONA Enterprise Unlimited
 ---|---|---
-FREE | 
+FREE | $79 |
 1000+ APIs | 
 Advanced graphics |
 Access to all plugins |
@@ -15,7 +15,7 @@ No royalties, no limits |
 
 
 SMALL BUSINESS
-$79
+
 DEVELOPER/MONTH
 (BILLED ANNUALLY)
 Corona SDK plus...
