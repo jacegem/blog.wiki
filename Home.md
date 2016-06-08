@@ -1,7 +1,7 @@
 
 
 ### 2016.06 
-[[Open API]] / [[Docker]] / [[Firebase]]
+[[Open API]] / [[Docker]] / [[Firebase]] / [[Scala]]
 - [[Corona]]
 - [[Ionic2]]
 - [[하이브리드 앱]]
