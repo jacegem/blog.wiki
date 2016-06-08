@@ -4,7 +4,7 @@
 ### 하드웨어 사양
 모델 이름|DS216+	|DS216play|	DS216|	DS216j|	DS216se
 ---|---|---|---|---|---
-CPU 모델|	`Intel Celeron N3050` | 	STM STiH412	 | Marvell Armada 385 88F6820 | 	Marvell Armada 385 88F6820	Marvell Armada 370 88F6707
+CPU 모델|	`Intel Celeron N3050` | 	STM STiH412	 | Marvell Armada 385 88F6820 | 	Marvell Armada 385 88F6820	| Marvell Armada 370 88F6707
 CPU 아키텍처 | 	`64-bit` | 32-bit	 | 32-bit	 | 32-bit	 | 32-bit
 CPU 주파수	 | 듀얼 코어 1.6 burst up to 2.16 GHz | 	듀얼 코어 1.5 GHz	 | 듀얼 코어 1.3 GHz	 | 듀얼 코어 1.0 GHz	 | 800 MHz
 
