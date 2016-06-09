@@ -54,3 +54,10 @@ CP로 시작하는 COM 을 추가합니다.
 에러가 발생합니다. 
 
 ![](https://goo.gl/T05D9B)
+
+참조한 COM의 속성을 확인합니다. 
+
+`Interop 형식 포함`을 `False` 로 변경합니다. 
+
+![](https://goo.gl/iV5gpd)
+
