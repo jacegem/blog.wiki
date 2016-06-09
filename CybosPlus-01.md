@@ -67,7 +67,7 @@ CP로 시작하는 COM 을 추가합니다.
 
 ![](https://goo.gl/3M2eqe)
 
-코드 뼈대를 만들어 봅니다. 
+코드를 작성합니다. 샘플에 있는 소스를 복사하였습니다. 
 
 ```cs
     public partial class MainWindow : Window
