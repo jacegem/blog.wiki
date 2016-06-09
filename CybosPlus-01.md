@@ -1,4 +1,6 @@
 
+Visual Studio에서 프로젝트를 생성합니다. 
+
 MainWindow.xaml 파일에서 button을 추가합니다. 
 
 ```xml
