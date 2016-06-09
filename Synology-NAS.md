@@ -21,3 +21,7 @@ CPU 주파수	 | 듀얼 코어 1.6 burst up to 2.16 GHz | 	듀얼 코어 1.5 GHz
 
 
 [시놀로지-215j-VS-216j-제품비교-자료-가정용-나스-NAS](http://102smart.tistory.com/entry/%EC%8B%9C%EB%86%80%EB%A1%9C%EC%A7%80-215j-VS-216j-%EC%A0%9C%ED%92%88%EB%B9%84%EA%B5%90-%EC%9E%90%EB%A3%8C-%EA%B0%80%EC%A0%95%EC%9A%A9-%EB%82%98%EC%8A%A4-NAS)
+
+외장하드 및 하드디스크 필독사항!
+![](https://goo.gl/GeYJom)
+
