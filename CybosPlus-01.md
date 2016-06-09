@@ -59,5 +59,8 @@ CP로 시작하는 COM 을 추가합니다.
 
 `Interop 형식 포함`을 `False` 로 변경합니다. 
 
-![](https://goo.gl/iV5gpd)
+![](https://goo.gl/3M2eqe)
+
+
+
 
