@@ -1,5 +1,11 @@
 
+MainWindow.xaml 파일에서 button을 추가합니다. 
 
+```xml
+    <Grid>
+        <Button Name="search" Click="search_Click" Content="Click Here" /> 
+    </Grid>
+```
 
 클릭 이벤트 코드를 추가합니다. 
 ```cs
