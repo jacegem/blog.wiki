@@ -2,7 +2,7 @@
 
 
 클릭 이벤트 코드를 추가합니다. 
-```
+```cs
 namespace stock_csduck
 {
     /// <summary>
