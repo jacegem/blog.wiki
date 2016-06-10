@@ -1,4 +1,13 @@
 
+### OpenAPI를 제공하는 사이트
+
+- Daum (http://dna.daum.net/)
+- Naver (http://openapi.naver.com/)
+- Google (http://code.google.com/more/ )
+- Youtube (http://youtube.com/dev)
+- Flickr (http://www.flickr.com/services/)
+- Openmaru (https://api.openmaru.com/)
+
 
 ### Open API 장점·단점
 
