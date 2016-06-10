@@ -2,10 +2,10 @@
 
 ### Open API 장점·단점
 
- |장점|단점
+OpenAPI|장점|단점
 ---|---|---
-API제공자|어플리케이션의 주도권·통제권을 확보<br>하위 유저나 메쉬업 서비스의 영향력 확보|
-API사용자|미리구현된 DB사용으로 쉬운 DB구축<br>쉬운 어플리케이션 구현이 가능<br>정보제공자와 개발자 간의 상호 연결성 극대화|
+API제공자|어플리케이션의 주도권·통제권을 확보<br>하위 유저나 메쉬업 서비스의 영향력 확보|라이브러리 구축의 비용<br>수입원(광고)의 효과가 떨어질 우려<br>API데이터 처리를 위한 설비 구축
+API사용자|미리구현된 DB사용으로 쉬운 DB구축<br>쉬운 어플리케이션 구현이 가능<br>정보제공자와 개발자 간의 상호 연결성 극대화|충분하지 못할 라이브러리<br>정보제공자와 수익 분배
 
 
 
@@ -45,4 +45,12 @@ Open API는 서비스, 정보, 데이터 등을 언제, 어디서, 누구나 쉽
 ---
 
 - http://jinypia.blogspot.kr/2014/11/open-api.html
+- http://cafe.naver.com/openapi/
+- http://dna.daum.net/DNALatte/
+- http://dev.naver.com/
+- http://code.google.com/intl/ko/
+- http://www.openonweb.com/
+- http://www.programmableweb.com/
+
+
 
