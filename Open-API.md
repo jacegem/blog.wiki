@@ -1,4 +1,25 @@
 
+
+### Open API 장점·단점
+
+|장점|단점
+---|---|---
+API제공자|어플리케이션의 주도권·통제권을 확보<br>하위 유저나 메쉬업 서비스의 영향력 확보|
+API사용자|미리구현된 DB사용으로 쉬운 DB구축<br>쉬운 어플리케이션 구현이 가능<br>정보제공자와 개발자 간의 상호 연결성 극대화|
+
+
+
+
+### 웹서비스 
+Open API 에서는 주로 사용하는 웹서비스 기술로 SOAP(Simple Object Access Protocol)과 REST(Representational State Template)가 사용된다.
+
+### SOAP
+HTTP, HTTPS, SMTP 등을 통해 XML기반 메세지를 교환하는 프로토콜
+
+장점 : 
+
+---
+
 Open API는 서비스, 정보, 데이터 등을 언제, 어디서, 누구나 쉽게 이용할 수 있도록 공개된 API를 말한다. 
 
 플랫폼 독립적으로 새로운 응용 서비스를 쉽게 개발 할 수 있도록 한다. 
@@ -8,9 +29,6 @@ Open API는 서비스, 정보, 데이터 등을 언제, 어디서, 누구나 쉽
 메타블로그들도 공개 API를 사용하여 만드는 것들이다.
 
 주요 기술로는 웹서비스, SOAP, REST, XML, JSON, OAuth 등이 있다. 
-
-### 웹서비스 
-Open API 에서는 주로 사용하는 웹서비스 기술로 SOAP(Simple Object Access Protocol)과 REST(Representational State Template)가 사용된다.
 
 
 
