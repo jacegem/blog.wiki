@@ -9,7 +9,8 @@ Open API는 서비스, 정보, 데이터 등을 언제, 어디서, 누구나 쉽
 
 주요 기술로는 웹서비스, SOAP, REST, XML, JSON, OAuth 등이 있다. 
 
-웹서비스 : Open API 에서는 주로 사용하는 웹서비스 기술로 SOAP(Simple Object Access Protocol)과 REST(Representational State Template)가 사용된다.
+### 웹서비스 
+Open API 에서는 주로 사용하는 웹서비스 기술로 SOAP(Simple Object Access Protocol)과 REST(Representational State Template)가 사용된다.
 
 
 
