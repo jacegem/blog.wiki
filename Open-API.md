@@ -45,6 +45,7 @@ Open API는 서비스, 정보, 데이터 등을 언제, 어디서, 누구나 쉽
 ---
 
 - http://jinypia.blogspot.kr/2014/11/open-api.html
+- https://prezi.com/jtyejs0yg68s/open-api/
 - http://cafe.naver.com/openapi/
 - http://dna.daum.net/DNALatte/
 - http://dev.naver.com/
