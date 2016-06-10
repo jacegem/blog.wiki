@@ -2,6 +2,7 @@
 
 ### 2016.06 
 - [[Open API]] / [[Docker]] / [[Firebase]] / [[Scala]] 
+- [[Visual Studio Code Extension]]
 - [[도서 추천 목록]] / 
 - [[앱.사이트 모아보기]] / [[앱.하루 한페이지]]
 - [[찰스 두히그 강연]]
