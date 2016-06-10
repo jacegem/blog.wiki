@@ -1,7 +1,7 @@
 
 
 ### 2016.06 
-- [[알고리즘]] / [[DEVIEW]]
+- [[알고리즘]] / [[DEVIEW]] / [[jQuery]]
 - [[Open API]] / [[Docker]] / [[Firebase]] / [[Scala]] 
 - [[Visual Studio Code Extension]]
 - [[도서 추천 목록]] / 
