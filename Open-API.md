@@ -1,5 +1,5 @@
 
-### OpenAPI를 제공하는 사이트
+### OpenAPI를 제공하는 사이트 (일부)
 
 - Daum (http://dna.daum.net/)
 - Naver (http://openapi.naver.com/)
