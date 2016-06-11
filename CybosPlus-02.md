@@ -14,3 +14,8 @@ Visual Studio Github Extension을 설치한다.
 
 ![](https://goo.gl/v8l00A)
 
+
+https://tortoisegit.org/ 설치. 탐색기에서 git사용을 위해 설치합니다. Visual Studio에서 연결하려고 하니, 익숙하지 않아서 잘 안되네요.
+
+![])(https://goo.gl/VBmqTG)
+
