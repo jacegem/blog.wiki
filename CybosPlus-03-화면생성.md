@@ -19,9 +19,6 @@ CPTRADELib.CpTdUtilClass m_TdUtil = new CPTRADELib.CpTdUtilClass();
 m_arAccount = (Array)m_TdUtil.AccountNumber;
 ```
 
-얻을 수 있는 다른 정보들을 확인하기 위해 도움말 파일에서 CpUtil 쪽을 살펴본다. 
-
-![](https://goo.gl/n3Z8ZP)
 
 
 드라이버 설치 http://www.lg.com/us/lgeai/drivers
