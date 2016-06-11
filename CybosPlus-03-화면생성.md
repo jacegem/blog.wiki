@@ -25,3 +25,8 @@ http://money.daishin.co.kr/cybosplus/ 에서 도움말 파일을 제공한다.
 
 드라이버 설치 http://www.lg.com/us/lgeai/drivers
 
+모의 계좌에 가입한다. 
+
+
+
+
