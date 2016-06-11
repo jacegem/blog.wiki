@@ -4,6 +4,9 @@
 - [[CybosPlus 02]]
 
 
+http://vts.daishin.com/dw/main.asp 에서 모의투자 가입.
+
+
 ---
 
 할일
