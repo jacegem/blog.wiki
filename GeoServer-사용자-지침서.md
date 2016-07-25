@@ -1,4 +1,80 @@
 
+# Chapter 1. 소개
+## 1.1 개요
+GeoServer 는 Java 로 개발되어 지리공간(geospatial) 데이터를 공유·편집할 수 있는 오픈 소스 GIS 소프트웨어 서버입니다. 호환성(interoperability)을 전제로 설계되었기 때문에, 개방형 표준을 따르는 다양한 공간 데이터 소스를 생산할 수 있습니다.
+
+# Chapter 2. 설치
+
+## 2.4 Web archive (WAR)
+
+# Chapter 4. GeoServer 데이터 디렉토리
+
+## 4.2 데이터 디렉토리 설정
+
+### 4.2.4 Web Archive
+
+#### 4.2.4.1 Servlet context parameter
+
+```xml
+<web-app>
+...
+  <context-param>
+    <param-name>GEOSERVER_DATA_DIR</param-name>
+    <param-value>/var/lib/geoserver_data</param-value>
+  </context-param>
+...
+</web-app>
+```
+
+## 4.3 데이터 디렉토리의 구조
+
+### 4.3.1 The .xml files
+
+파일 | 설명
+---|---
+global.xml | 모든 서비스에 공통적인 연락처 정보, JAI 설정, 캐릭터셋, 세부 정보 수준(verbosity) 등의 설정 정보를 담고 있습니다.
+logging.xml | 로그 수준, 로그 파일 위치, 로그를 표준 출력(stdout)할지 여부 등 로그 파라미터를 설정합니다.
+wcs.xml | WCS 서비스를 위한 서비스 메타데이터 및 여러 설정 정보를 담고 있습니다.
+wfs.xml | WFS 서비스를 위한 서비스 메타데이터 및 여러 설정 정보를 담고 있습니다.
+wms.xml | WMS 서비스를 위한 서비스 메타데이터 및 여러 설정 정보를 담고 있습니다.
+
+### 4.3.5 geosearch
+`geosearch` 디렉토리는 KML 파일의 출력 범위 기준(regionation)에 대한 정보를 담고 있습니다. 
+
+### 4.3.6 gwc
+`gwc` 디렉토리는 GeoWebCache 서비스가 생성한 캐시(cache)를 보관합니다.
+
+### 4.3.7 layergroups
+`layergroups` 디렉토리는 정의도니 레이어 그룹(layergroup)에 대한 설정 정보를 담고 있습니다.
+
+### 4.3.8 logs
+`logs` 디렉토리는 로그 프로파일(logging profiles)과 기본 `geoserver.log` 로그 파일에 대한 설정 정보를 담고 있습니다.
+
+### 4.3.9 palettes
+`palettes` 디렉토리는 미리 계산된(pre-computed) 이미지 팔레트(Image Palettes)를 저장하는데 사용됩니다. GeoServer WMS 가 생산된 이미지의 질을 유지하면서도 용량을 줄이기 위한 한 방편으로 이미지 팔레트를 사용합니다. 
+
+### 4.3.10 security
+`security` 디렉토리는 GeoServer의 보안 서브시스템을 설정하는 데 사용되는 파일들을 담고 있습니다. 접속 역할(access roles)을 정의하는 일련의 속성(property) 파일도 포함되는데, 이 속성 파일은 각 역할이 접속할 수 있도록 인증받은 서비스 및 데이터도 함께 정의하고 있습니다.
+
+### 4.3.11 styles
+`styles` 디렉토리는 GeoServer WMS 가 사용하는 스타일 정보를 담은  Styled Layer Description(SLD) 파일을 담고 있습니다. 이 디렉토리 안의 catalog.xml 파일 내부에는 각각 다음과 같은 값이 존재합니다. 
+```xml
+<style id="point_style" file="default_point.sld"/>
+```
+
+### 4.3.12 templates
+`templates` 디렉토리는 GeoServer 의 templating 서브시스템이 사용하는 파일을 담고 있습니다. 템플릿은 다양한 GeoServer 작업의 산출물을 사용자정의하는 데 사용됩니다.
+
+### 4.3.13 user_projections
+`user_projections` 디렉토리는 사용자정의 공간 참조 시스템(custom spatial reference systems)을 정의하는 데 사용되는 epsg.properties 파일을 담고 있습니다. 이 파일은 공식 EPSG 데이터베이스의 일부가 아닙니다.
+
+### 4.3.14 www
+`www` 디렉토리는 GeoServer 가 일반적인 웹 서버처럼 파일들을 서비스할 수 있도록 해줍니다. 이 디렉토리의 내용물은 `http://<host:port>/geoserver/www` 주소에서 서비스됩니다. 정식 웹 서버를 대체할 만큼은 아니지만, 클라이언트 중심(client-side) 매핑 응용 프로그램을 서비스하는 데 유용합니다. 
+
+
+
+
+
 ---
 ## 참고
 - http://www.osgeo.kr/149
