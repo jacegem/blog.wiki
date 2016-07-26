@@ -85,6 +85,13 @@ Connections | 백터 저장소(vector stores) 참조 개수 위의 경우에는 
 Memory Usage | GeoServer 가 현재 사용하고 있는 메모리 용량입니다. 
 
 
+### 5.2.5 JAI
+Java Advanced Imaging(JAI)는 Sun Microsystems 가 개발하고 오픈소스 라이선스에 따라 배포하느 이미지 조정(manipulation) 라이브러리입니다. JAI Image I/O Tools 는 표준 Java Image I/O Framework 을 위한 읽기 도구(reader), 쓰기 도구(writer), 스트리밍 플러그인(stream plug-in)을 제공합니다. WMS 및 WCS 실행 시 모두 사용하는 몇몇 JAI 파라미터들을 JAI Settings 페이지에서 설정할 수 있습니다.
+
+#### 5.2.5.1 메모리와 타일링
+대용량 이미지를 서비스할 때 이미지 전체를 메모리에 로드하기보다 이미지 서브셋(subsets)으로 작업하는 편이 효율적입니다. 원본 이미지를 모자이크처럼 쪼개서(tessellation) 전체 이미지 데이터를 한꺼번에 읽기보다 조금씩 일어들이는 타일링 기법이 널리 쓰입니다. 하나의 타일(tile)을 처리할 경우 주변 타일도 함께 처리해야 하는 경우가 대부분이기 때문에, 타일링 기법을 타일 캐싱(tile-caching) 매커니즘과 함께 사용해야 합니다. 다음 JAI 파라미터 설정을 통해 작업 효율을 최적화하기 위한 JAI 캐시 메커니즘을 관리할 수 있습니다.
+
+
 
 
 
